@@ -1,0 +1,43 @@
+{
+  "patient_no": "P-1001",
+  "patient_name": "Demo Hasta",
+  "encounter_no": "ENC-2026-0001",
+  "insurance_company": "Allianz",
+  "package_name": "Ayaktan Tedavi Paketi",
+  "insurance_limit": 5000,
+  "procedures": [
+    {
+      "code": "MR",
+      "name": "MR Görüntüleme",
+      "amount": 3800,
+      "is_package_included": false,
+      "requires_document": "doctor_report"
+    },
+    {
+      "code": "FTR",
+      "name": "Fizik Tedavi Seansı",
+      "amount": 1000,
+      "is_package_included": false,
+      "requires_document": "approval_form"
+    },
+    {
+      "code": "EST",
+      "name": "Estetik İşlem",
+      "amount": 2000,
+      "is_package_included": false
+    }
+  ],
+  "invoice_items": [
+    {
+      "procedure_code": "MR",
+      "description": "MR Görüntüleme",
+      "amount": 3800
+    }
+  ],
+  "documents": [
+    {
+      "document_type": "doctor_report",
+      "file_ref": "demo/report.pdf"
+    }
+  ]
+}

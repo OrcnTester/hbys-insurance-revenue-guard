@@ -1,0 +1,55 @@
+patient_no,patient_name,encounter_no,insurance_company,package_name,insurance_limit,procedure_code,procedure_name,procedure_amount,is_package_included,invoice_exists,invoice_amount,document_types
+10001,Ahmet Yılmaz,ENC-2026-1001,Allianz,Standart,3500,MR,MR Çekimi,3800,false,false,0,doctor_report
+10002,Mehmet Demir,ENC-2026-1002,Axa,Standart,2500,EST,Estetik İşlem,3200,false,false,0,patient_consent
+10003,Ayşe Kaya,ENC-2026-1003,Allianz,Standart,3000,FTR,Fizik Tedavi,1200,false,true,1200,approval_form
+10004,Zeynep Arslan,ENC-2026-1004,Axa,Standart,2500,MR,MR Çekimi,2600,false,false,0,
+10005,Emre Koç,ENC-2026-1005,Allianz,Standart,3500,EST,Estetik İşlem,4000,false,false,0,
+10006,Murat Çelik,ENC-2026-1006,Acıbadem,Standart,3000,MR,MR Çekimi,2800,false,true,2800,doctor_report
+10007,Elif Demir,ENC-2026-1007,Allianz,Standart,3500,FTR,Fizik Tedavi,1500,false,false,0,approval_form
+10008,Burak Şahin,ENC-2026-1008,Axa,Standart,2500,EST,Estetik İşlem,2700,false,false,0,
+10009,Ceren Aydın,ENC-2026-1009,Allianz,Standart,3000,MR,MR Çekimi,3100,false,false,0,
+10010,Serkan Yıldız,ENC-2026-1010,Axa,Standart,2500,FTR,Fizik Tedavi,1100,false,true,1100,
+
+10011,Selin Koç,ENC-2026-1011,Allianz,Standart,3500,MR,MR Çekimi,3600,false,false,0,
+10012,Derya Çelik,ENC-2026-1012,Axa,Standart,2500,EST,Estetik İşlem,2900,false,false,0,
+10013,Can Arslan,ENC-2026-1013,Allianz,Standart,3000,FTR,Fizik Tedavi,1400,false,false,0,approval_form
+10014,Merve Aydın,ENC-2026-1014,Axa,Standart,2500,MR,MR Çekimi,2600,false,true,2600,doctor_report
+10015,Hakan Demir,ENC-2026-1015,Allianz,Standart,3500,EST,Estetik İşlem,4200,false,false,0,
+10016,Onur Yılmaz,ENC-2026-1016,Acıbadem,Standart,3000,MR,MR Çekimi,2700,false,true,2700,
+10017,Ebru Kaya,ENC-2026-1017,Allianz,Standart,3500,FTR,Fizik Tedavi,1300,false,false,0,approval_form
+10018,Gizem Şahin,ENC-2026-1018,Axa,Standart,2500,EST,Estetik İşlem,2800,false,false,0,
+10019,Tolga Koç,ENC-2026-1019,Allianz,Standart,3000,MR,MR Çekimi,3200,false,false,0,
+10020,Fatma Yıldız,ENC-2026-1020,Axa,Standart,2500,FTR,Fizik Tedavi,1200,false,true,1200,
+
+10021,Deniz Çelik,ENC-2026-1021,Allianz,Standart,3500,MR,MR Çekimi,3700,false,false,0,
+10022,Emine Kaya,ENC-2026-1022,Axa,Standart,2500,EST,Estetik İşlem,3100,false,false,0,
+10023,Ali Demir,ENC-2026-1023,Allianz,Standart,3000,FTR,Fizik Tedavi,1500,false,false,0,
+10024,Kaan Yıldız,ENC-2026-1024,Axa,Standart,2500,MR,MR Çekimi,2600,false,true,2600,
+10025,Seda Arslan,ENC-2026-1025,Allianz,Standart,3500,EST,Estetik İşlem,4300,false,false,0,
+10026,Bora Şahin,ENC-2026-1026,Acıbadem,Standart,3000,MR,MR Çekimi,2800,false,true,2800,
+10027,Melis Aydın,ENC-2026-1027,Allianz,Standart,3500,FTR,Fizik Tedavi,1400,false,false,0,
+10028,Okan Koç,ENC-2026-1028,Axa,Standart,2500,EST,Estetik İşlem,2700,false,false,0,
+10029,İrem Çelik,ENC-2026-1029,Allianz,Standart,3000,MR,MR Çekimi,3300,false,false,0,
+10030,Umut Demir,ENC-2026-1030,Axa,Standart,2500,FTR,Fizik Tedavi,1200,false,true,1200,
+
+10031,Nazlı Kaya,ENC-2026-1031,Allianz,Standart,3500,MR,MR Çekimi,3800,false,false,0,
+10032,Arda Yılmaz,ENC-2026-1032,Axa,Standart,2500,EST,Estetik İşlem,3000,false,false,0,
+10033,Esra Şahin,ENC-2026-1033,Allianz,Standart,3000,FTR,Fizik Tedavi,1500,false,false,0,
+10034,Batuhan Koç,ENC-2026-1034,Axa,Standart,2500,MR,MR Çekimi,2600,false,true,2600,
+10035,Zehra Çelik,ENC-2026-1035,Allianz,Standart,3500,EST,Estetik İşlem,4400,false,false,0,
+10036,Koray Demir,ENC-2026-1036,Acıbadem,Standart,3000,MR,MR Çekimi,2900,false,true,2900,
+10037,Aylin Kaya,ENC-2026-1037,Allianz,Standart,3500,FTR,Fizik Tedavi,1400,false,false,0,
+10038,Eren Yıldız,ENC-2026-1038,Axa,Standart,2500,EST,Estetik İşlem,2800,false,false,0,
+10039,Pelin Arslan,ENC-2026-1039,Allianz,Standart,3000,MR,MR Çekimi,3200,false,false,0,
+10040,Volkan Şahin,ENC-2026-1040,Axa,Standart,2500,FTR,Fizik Tedavi,1200,false,true,1200,
+
+10041,Hande Koç,ENC-2026-1041,Allianz,Standart,3500,MR,MR Çekimi,3700,false,false,0,
+10042,Mert Çelik,ENC-2026-1042,Axa,Standart,2500,EST,Estetik İşlem,3100,false,false,0,
+10043,Nur Demir,ENC-2026-1043,Allianz,Standart,3000,FTR,Fizik Tedavi,1500,false,false,0,
+10044,Barış Yılmaz,ENC-2026-1044,Axa,Standart,2500,MR,MR Çekimi,2600,false,true,2600,
+10045,Tuğba Kaya,ENC-2026-1045,Allianz,Standart,3500,EST,Estetik İşlem,4500,false,false,0,
+10046,Kerem Şahin,ENC-2026-1046,Acıbadem,Standart,3000,MR,MR Çekimi,2800,false,true,2800,
+10047,Sevgi Arslan,ENC-2026-1047,Allianz,Standart,3500,FTR,Fizik Tedavi,1400,false,false,0,
+10048,Oğuz Koç,ENC-2026-1048,Axa,Standart,2500,EST,Estetik İşlem,2700,false,false,0,
+10049,Aslı Çelik,ENC-2026-1049,Allianz,Standart,3000,MR,MR Çekimi,3300,false,false,0,
+10050,Hüseyin Demir,ENC-2026-1050,Axa,Standart,2500,FTR,Fizik Tedavi,1200,false,true,1200,

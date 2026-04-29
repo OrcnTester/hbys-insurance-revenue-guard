@@ -1,0 +1,14 @@
+{
+  "Allianz": {
+    "MR": {"covered": true, "max_amount": 3500, "required_document": "doctor_report"},
+    "FTR": {"covered": true, "max_amount": 1200, "required_document": "approval_form"},
+    "EST": {"covered": false, "max_amount": null, "required_document": null}
+  },
+  "Axa": {
+    "MR": {"covered": true, "max_amount": 4000, "required_document": "doctor_report"},
+    "BT": {"covered": true, "max_amount": 2800, "required_document": "doctor_report"},
+    "LAB": {"covered": true, "max_amount": 1500, "required_document": null},
+    "FTR": {"covered": true, "max_amount": 1000, "required_document": "approval_form"},
+    "EST": {"covered": false, "max_amount": null, "required_document": "patient_consent"}
+  }
+}
